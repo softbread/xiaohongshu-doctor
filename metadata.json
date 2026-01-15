@@ -1,0 +1,5 @@
+{
+  "name": "Xiaohongshu Note Doctor",
+  "description": "A smart content analysis tool for Xiaohongshu (Little Red Book) creators. Detects sensitive keywords based on platform regulations and uses AI to score content quality and viral potential.",
+  "requestFramePermissions": []
+}
